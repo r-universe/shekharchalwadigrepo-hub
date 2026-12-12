@@ -8,6 +8,9 @@
 [submodule "clinChat"]
 	path = clinChat
 	url = https://github.com/shekharchalwadigrepo-hub/clinchat
+[submodule "clinRval"]
+	path = clinRval
+	url = https://github.com/shekharchalwadigrepo-hub/clinrval
 [submodule "definecore"]
 	path = definecore
 	url = https://github.com/shekharchalwadigrepo-hub/definecore
